@@ -1,263 +1,263 @@
-188.112.131.195:80:HTTP
-HTTP:ZW
-CA:Canada
-United Kingdom:Elite
-Elite:Yes
-No:11 secs ago
-11 secs ago:45.194.41.16:8080
-45.119.133.218:3128:HTTP
-HTTP:DE
-SG:Singapore
-Italy:Anonymous
-Elite:No
-Yes:11 secs ago
-11 secs ago:43.207.113.167:44580
-173.212.207.102:1214:HTTP
-HTTP:ES
-CH:Switzerland
-Netherlands:Elite
-Elite:No
-No:11 secs ago
-11 secs ago:64.188.29.191:8080
-108.131.152.118:5050:HTTP
-HTTP:CA
-ZA:South Africa
-India:Anonymous
-Elite:Yes
-No:11 secs ago
-29 secs ago:217.162.8.134:80
-196.204.83.232:1981:HTTP
-HTTP:HK
-US:United States
-Finland:Anonymous
-Anonymous:Yes
-Yes:29 secs ago
-29 secs ago:13.208.246.143:46020
-154.201.126.245:8080:HTTP
-HTTP:BR
-US:United States
-Senegal:Elite
-Anonymous:No
-No:29 secs ago
-29 secs ago:188.165.199.207:80
-45.195.104.6:80:HTTP
-HTTP:DE
-IN:India
-Hong Kong:Elite
-Elite:No
-No:29 secs ago
-29 secs ago:20.235.56.94:8080
-34.122.187.196:80:HTTP
-HTTP:DE
-JP:Japan
-India:Anonymous
-Elite:No
-No:29 secs ago
-29 secs ago:103.151.20.131:80
-103.165.41.114:3128:HTTP
-HTTP:SG
-BE:Belgium
+44.200.234.67:8097:HTTP
+HTTP:US
+ES:Spain
 United States:Elite
+Elite:Yes
+No:8 secs ago
+8 secs ago:78.135.77.208:3128
+79.164.29.51:10808:HTTP
+HTTP:AT
+TW:Taiwan
+United States:Anonymous
 Elite:No
-Yes:29 secs ago
-29 secs ago:190.58.248.86:80
-32.223.6.94:80:HTTP
-HTTP:FR
+No:8 secs ago
+8 secs ago:20.235.56.94:8080
+44.251.163.66:7405:HTTP
+HTTP:NL
 US:United States
-South Africa:Elite
-Elite:No
-No:29 secs ago
-29 secs ago:109.199.119.160:80
-102.244.78.61:8090:HTTP
-HTTP:US
-ZW:Zimbabwe
-Germany:Elite
+Indonesia:Anonymous
 Anonymous:No
-No:29 secs ago
-29 secs ago:72.56.73.23:80
-219.93.101.62:80:HTTP
+No:8 secs ago
+8 secs ago:102.244.78.61:8090
+34.43.46.91:80:HTTP
+HTTP:MY
+MY:Malaysia
+Zimbabwe:Anonymous
+Elite:Yes
+No:14 secs ago
+14 secs ago:197.221.249.196:80
+41.220.16.211:80:HTTP
 HTTP:US
-PH:Philippines
+SN:Senegal
 Japan:Anonymous
+Anonymous:No
+No:14 secs ago
+14 secs ago:217.154.195.87:8888
+195.114.209.50:80:HTTP
+HTTP:US
+DE:Germany
+Japan:Anonymous
+Anonymous:No
+No:14 secs ago
+14 secs ago:43.167.221.153:8080
+52.56.143.248:3128:HTTP
+HTTP:TT
+US:United States
+France:Anonymous
+Elite:No
+No:14 secs ago
+14 secs ago:8.219.97.248:80
+209.97.150.167:3128:HTTP
+HTTP:US
+VN:Vietnam
+United States:Anonymous
+Anonymous:Yes
+Yes:22 secs ago
+24 secs ago:49.200.116.85:80
+203.99.240.179:80:HTTP
+HTTP:US
+CO:Colombia
+India:Anonymous
+Anonymous:No
+No:24 secs ago
+24 secs ago:174.138.119.88:80
+31.28.4.192:80:HTTP
+HTTP:ZW
+GB:United Kingdom
+Zimbabwe:Anonymous
+Anonymous:No
+No:24 secs ago
+1 min ago:34.140.137.151:80
+154.201.127.158:8080:HTTP
+HTTP:PH
+PH:Philippines
+Argentina:Elite
+Anonymous:No
+No:1 min ago
+1 min ago:103.151.20.131:80
+207.180.254.198:8080:HTTP
+HTTP:ZA
+HK:Hong Kong
+Czech Republic:Elite
+Anonymous:No
+Yes:1 min ago
+1 min ago:47.91.120.190:80
+77.242.177.57:3128:HTTP
+HTTP:JP
+US:United States
+France:Elite
 Elite:No
 No:1 min ago
-1 min ago:196.1.93.16:80
-114.111.151.41:80:HTTP
-HTTP:ZW
-US:United States
-India:Elite
-Elite:Yes
-Yes:1 min ago
-1 min ago:41.65.103.168:8080
-201.165.187.252:999:HTTP
-HTTP:IN
+1 min ago:39.109.113.97:4090
+103.88.234.239:40011:HTTP
+HTTP:US
+HK:Hong Kong
+Germany:Elite
+Anonymous:No
+Yes:2 mins ago
+3 mins ago:103.118.85.144:6321
+47.89.159.212:8010:HTTP
+HTTP:KR
 DE:Germany
-United Kingdom:Elite
-Elite:Yes
-Yes:1 min ago
-1 min ago:154.201.127.230:8080
-185.153.231.35:33271:HTTP
-HTTP:RU
-US:United States
-India:Anonymous
+Chile:Elite
 Elite:No
-Yes:2 mins ago
-2 mins ago:159.203.61.169:3128
-103.234.35.159:8080:HTTP
-HTTP:TH
-MX:Mexico
-Lithuania:Elite
-Elite:No
-No:2 mins ago
-2 mins ago:31.28.4.192:80
-138.68.235.51:80:HTTP
-HTTP:GR
-NL:Netherlands
-Singapore:Elite
-Elite:Yes
-Yes:2 mins ago
-2 mins ago:56.112.93.245:17468
-31.220.78.244:80:HTTP
-SOCKS4:VN
-KG:Kyrgyzstan
-Pakistan:Elite
-Transparent:No
 No:3 mins ago
-3 mins ago:102.0.16.24:8080
-40.177.104.199:9651:HTTP
-HTTP:HK
-ES:Spain
-Singapore:Elite
+3 mins ago:163.227.244.244:8080
+103.167.171.151:8097:HTTP
+HTTP:AR
+MX:Mexico
+Philippines:Elite
+Anonymous:Yes
+Yes:3 mins ago
+4 mins ago:202.169.229.139:53281
+181.49.100.190:8080:HTTP
+HTTP:ID
+IN:India
+France:Elite
+Anonymous:No
+No:4 mins ago
+4 mins ago:47.237.92.86:3129
+47.76.144.139:9443:HTTP
+HTTP:AE
+US:United States
+Senegal:Elite
 Elite:No
 No:4 mins ago
-4 mins ago:104.168.133.121:3128
-157.230.219.85:8118:HTTP
-HTTP:FR
-PY:Paraguay
-South Africa:Elite
-Elite:Yes
-Yes:4 mins ago
-5 mins ago:104.223.72.116:12345
-13.245.161.189:5712:HTTP
-HTTP:US
-US:United States
-Russia:Elite
+4 mins ago:46.23.61.97:8080
+103.142.255.32:8080:HTTP
+HTTP:SG
+TR:Turkey
+Sweden:Elite
 Elite:No
 Yes:5 mins ago
-5 mins ago:8.211.42.167:8083
-180.232.127.250:3128:HTTP
-HTTP:ID
-US:United States
-United States:Elite
-Transparent:No
-No:7 mins ago
-7 mins ago:176.105.212.219:8080
-38.41.27.150:11201:HTTP
+5 mins ago:193.106.57.96:5678
+110.38.161.50:1080:SOCKS4
 HTTP:ID
 PH:Philippines
-Chile:Transparent
+Indonesia:Transparent
+Elite:No
+Yes:6 mins ago
+6 mins ago:45.195.90.142:8080
+128.140.113.110:8081:HTTP
+HTTP:US
+JP:Japan
+Pakistan:Elite
+Transparent:No
+No:6 mins ago
+6 mins ago:8.220.204.215:808
+8.213.222.157:5060:HTTP
+HTTP:PK
+US:United States
+France:Elite
 Anonymous:No
+No:6 mins ago
+6 mins ago:8.211.195.173:5555
+149.129.255.179:6588:HTTP
+HTTP:IN
+GR:Greece
+Indonesia:Transparent
+Elite:No
 No:7 mins ago
-7 mins ago:47.252.47.39:1080
-103.79.96.154:4153:SOCKS4
-HTTP:MX
+7 mins ago:103.161.131.110:8080
+190.104.252.14:999:HTTP
+HTTP:PK
+US:United States
+Indonesia:Elite
+Transparent:No
+No:8 mins ago
+8 mins ago:188.164.201.197:666
+101.36.112.205:1081:HTTP
+HTTP:GB
 JP:Japan
 South Korea:Elite
 Elite:No
-No:7 mins ago
-7 mins ago:47.250.159.65:1080
-63.180.203.233:3128:HTTP
-HTTP:IN
-ID:Indonesia
-United States:Transparent
-Elite:Yes
 No:8 mins ago
-8 mins ago:165.154.20.187:10808
-34.207.102.197:12662:HTTP
-HTTP:NL
-CO:Colombia
-Indonesia:Transparent
-Transparent:No
-No:11 mins ago
-11 mins ago:18.224.94.46:10366
-56.228.13.15:6102:HTTP
-HTTP:BR
+9 mins ago:109.172.80.158:443
+103.101.98.145:8080:HTTP
+SOCKS4:VE
 IN:India
-United States:Elite
-Elite:Yes
-No:12 mins ago
-12 mins ago:79.106.108.156:8079
-54.198.140.56:8049:HTTP
-SOCKS4:RU
-MY:Malaysia
-India:Transparent
-Anonymous:Yes
-No:16 mins ago
-16 mins ago:45.195.91.59:8080
-45.117.60.149:8082:HTTP
-SOCKS4:NE
-BD:Bangladesh
-Indonesia:Elite
-Elite:Yes
-Yes:16 mins ago
-16 mins ago:61.9.32.142:58765
-2.189.86.84:8443:HTTP
-HTTP:DE
-IN:India
-Indonesia:Transparent
+Pakistan:Elite
 Transparent:No
-No:17 mins ago
-17 mins ago:163.227.248.81:8818
-126.209.107.170:8082:HTTP
-HTTP:TH
+No:9 mins ago
+9 mins ago:181.129.147.163:8080
+102.217.139.31:8180:HTTP
+HTTP:EG
 ID:Indonesia
-Indonesia:Transparent
+Sierra Leone:Transparent
+Elite:No
+No:9 mins ago
+9 mins ago:47.251.87.199:8008
+47.90.167.27:8081:HTTP
+HTTP:US
+SG:Singapore
+Venezuela:Transparent
 Transparent:No
-No:17 mins ago
-17 mins ago:8.216.40.169:7890
-45.194.41.155:8080:HTTP
+No:10 mins ago
+10 mins ago:87.76.1.80:8080
+8.211.42.167:8083:HTTP
+HTTP:IT
+AR:Argentina
+Vietnam:Elite
+Elite:No
+No:11 mins ago
+12 mins ago:103.210.35.182:8080
+81.34.115.5:3128:HTTP
+HTTP:VN
+ID:Indonesia
+India:Elite
+Elite:No
+No:12 mins ago
+12 mins ago:78.188.179.14:3310
+103.97.224.239:8841:HTTP
+HTTP:KE
+ID:Indonesia
+Indonesia:Elite
+Elite:No
+No:13 mins ago
+13 mins ago:194.150.110.134:80
+129.222.104.76:1080:SOCKS4
+SOCKS4:CA
+KR:South Korea
+Russia:Elite
+Elite:Yes
+Yes:14 mins ago
+14 mins ago:178.253.99.241:1080
+8.211.194.78:51:HTTP
 HTTP:IR
 ID:Indonesia
-Indonesia:Elite
+Indonesia:Transparent
+Transparent:No
+No:15 mins ago
+15 mins ago:222.127.206.145:8085
+177.136.44.194:54443:HTTP
+HTTP:RU
+AR:Argentina
+Venezuela:Anonymous
+Elite:No
+No:15 mins ago
+15 mins ago:216.49.115.7:8080
+95.129.101.73:80:HTTP
+HTTP:TH
+AR:Argentina
+India:Transparent
+Elite:No
+No:16 mins ago
+16 mins ago:148.224.14.254:999
+180.149.235.49:1911:HTTP
+HTTP:TR
+ID:Indonesia
+United States:Elite
 Elite:No
 No:17 mins ago
-17 mins ago:116.203.139.209:5678
-24.153.226.234:8056:HTTP
-HTTP:ID
-DE:Germany
-Panama:Transparent
-Transparent:No
-Yes:19 mins ago
-20 mins ago:199.21.78.35:3128
-103.48.68.126:83:HTTP
-HTTP:GB
-ID:Indonesia
-Indonesia:Elite
-Elite:No
-No:20 mins ago
-20 mins ago:8.220.204.92:443
-8.213.215.187:1081:HTTP
-HTTP:US
-US:United States
-Indonesia:Elite
-Elite:Yes
-No:21 mins ago
-21 mins ago:197.248.59.159:8082
-47.74.46.81:6379:HTTP
-HTTP:ID
-PK:Pakistan
-Cambodia:Elite
-Transparent:No
-No:23 mins ago
-24 mins ago:38.211.68.74:999
-103.178.41.46:9291:HTTP
-HTTP:TR
-MX:Mexico
-Pakistan:Elite
-Elite:Yes
-Yes:26 mins ago
-26 mins ago:190.140.31.195:9900
-90.188.56.158:4153:SOCKS4
+17 mins ago:84.55.46.85:8080
+95.3.92.2:8080:HTTP
 HTTP:TH
-ID:Indonesia
-Iran:Transparent
+TW:Taiwan
+United States:Elite
+Elite:No
+No:18 mins ago
+19 mins ago:38.75.80.32:999
+46.209.207.158:8080:HTTP
+SOCKS4:US
+IN:India
+Bangladesh:Transparent
